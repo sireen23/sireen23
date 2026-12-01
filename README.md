@@ -43,29 +43,6 @@
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## 🚀 Featured Projects
-
-### 🔔 [AlertHub – Microservices Alert Platform](https://github.com/sireen23/AlertHub)
-
-A full-stack alerting platform featuring 11 microservices, configurable alert rules, asynchronous messaging, and a React management dashboard.
-
-**Technologies:** Java, Spring Boot, Kafka, Docker, Kubernetes, React.
-
-### 🏋️ [Sportional Thinking – Fitness Web Application](https://github.com/sireen23/sportional-thinking)
-
-An interactive bilingual fitness platform featuring customizable workouts, visual exercise exploration, and workout history.
-
-🏆 Awarded 100/100 in both semesters and received an academic recommendation.
-
-**Technologies:** JavaScript, HTML, CSS, Firebase.
-
-[View Live Website](https://sportional-thinking-f5139.web.app/)
-
-### ⚖️ [Haifa Court Management System](https://github.com/sireen23/haifa-court-management-system)
-
-An independently developed desktop application for managing court cases, legal personnel, and hearing schedules.
-
-**Technologies:** Java, JavaFX, FXML, MVC.
 
 ## 📚 Currently Learning
 
@@ -80,7 +57,7 @@ An independently developed desktop application for managing court cases, legal p
 
 ## 🤝 Let's Connect
 
-Feel free to explore my repositories and connect with me on LinkedIn.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 ---
 
